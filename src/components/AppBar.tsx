@@ -1,10 +1,10 @@
-import { FC } from 'react';
+import { FC, PropsWithChildren } from 'react';
 import Link from "next/link";
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 import { useAutoConnect } from '../contexts/AutoConnectProvider';
 import NetworkSwitcher from './NetworkSwitcher';
 
-export const AppBar: FC = props => {
+export const AppBar: FC<PropsWithChildren> = props => {
   const { autoConnect, setAutoConnect } = useAutoConnect();
 
   return (
@@ -51,12 +51,8 @@ export const AppBar: FC = props => {
         {/* Nav Links */}
         <div className="hidden md:inline md:navbar-center">
           <div className="flex items-stretch">
-            <Link href="/">
-              <a className="btn btn-ghost btn-sm rounded-btn">Transaction Request</a>
-            </Link>
-            <Link href="/transfer">
-              <a className="btn btn-ghost btn-sm rounded-btn">Transfer Request</a>
-            </Link>
+            <Link href="/" className="btn btn-ghost btn-sm rounded-btn">Transaction Request</Link>
+            <Link href="/transfer" className="btn btn-ghost btn-sm rounded-btn">Transfer Request</Link>
           </div>
         </div>
 

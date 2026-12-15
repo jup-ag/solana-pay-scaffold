@@ -1,10 +1,10 @@
-import { FC } from "react";
+import { FC, PropsWithChildren } from "react";
 import pkg from '../../package.json';
 import { Heading } from "./Heading";
 import { RequestAirdrop } from "./RequestAirdrop";
 import { WalletSolBalance } from "./WalletSolBalance";
 
-export const Layout: FC = ({ children }) => {
+export const Layout: FC<PropsWithChildren> = ({ children }) => {
   return (
     <div className="md:hero mx-auto p-4">
       <div className="md:hero-content flex flex-col">

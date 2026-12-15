@@ -1,7 +1,7 @@
-import { FC } from 'react';
+import { FC, PropsWithChildren } from 'react';
 import Link from "next/link";
 
-export const ContentContainer: FC = props => {
+export const ContentContainer: FC<PropsWithChildren> = props => {
   return (
     <div className="flex-1 drawer h-52">
       {/* <div className="h-screen drawer drawer-mobile w-full"> */}
@@ -18,14 +18,10 @@ export const ContentContainer: FC = props => {
             <h1>Menu</h1>
           </li>
           <li>
-            <Link href="/">
-              <a>Home</a>
-            </Link>
+            <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="/basics">
-              <a>Basics</a>
-            </Link>
+            <Link href="/basics">Basics</Link>
           </li>
         </ul>
       </div>

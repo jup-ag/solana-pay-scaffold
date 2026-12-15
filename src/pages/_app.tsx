@@ -8,8 +8,8 @@ import { Footer } from '../components/Footer';
 import Notifications from '../components/Notification'
 import { Layout } from 'components/Layout';
 
-require('@solana/wallet-adapter-react-ui/styles.css');
-require('../styles/globals.css');
+import '@solana/wallet-adapter-react-ui/styles.css';
+import '../styles/globals.css';
 
 const App: FC<AppProps> = ({ Component, pageProps }) => {
   return (
