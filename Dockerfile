@@ -1,15 +1,12 @@
-FROM node:12-alpine
+FROM node:24-alpine
 
 WORKDIR /opt/app
 
-ENV NODE_ENV production
-
 COPY package*.json ./
-
-RUN npm ci 
+RUN npm ci
 
 COPY . /opt/app
+RUN npm run build
 
-RUN npm install --dev && npm run build
-
+ENV NODE_ENV=production
 CMD [ "npm", "start" ]
